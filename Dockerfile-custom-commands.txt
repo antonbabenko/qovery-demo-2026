@@ -1,0 +1,12 @@
+# To install extra deps: https://console.qovery.com/organization/0f7054c3-74d5-41a1-b546-148b98913e62/project/bae60cf0-002f-4dc3-b17f-55bac8c76dd4/environment/ab4dedb0-a2f4-431c-a64c-4831e8325d4c/application/474f1844-4c74-4445-89d8-b7f061a7d421/settings/terraform-configuration
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    awscli \
+    kubectl \
+    jq \
+    curl \
+    git \
+    python3 \
+    python3-pip \
+    python3-venv \
+  && rm -rf /var/lib/apt/lists/*
